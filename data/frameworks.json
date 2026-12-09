@@ -370,6 +370,13 @@
       "description": "Microsoft Research system for connecting LLM controllers to specialist ML models and tools from the broader AI community."
     },
     {
+      "name": "Jiva",
+      "category": "Agent SDK / framework",
+      "url": "https://github.com/KarmaloopAI/Jiva",
+      "repo": "KarmaloopAI/Jiva",
+      "description": "Open-source TypeScript autonomous agent for the terminal and cloud, with a Manager + Worker multi-agent mode, a code-optimized single-loop mode with LSP integration, MCP server support, skills, and personas."
+    },
+    {
       "name": "JoyAgent-JDGenie",
       "category": "Agent SDK / framework",
       "url": "https://github.com/jd-opensource/joyagent-jdgenie",
