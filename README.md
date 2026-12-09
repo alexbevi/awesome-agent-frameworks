@@ -404,6 +404,7 @@ Agents and support tools built for software development, browser automation, des
 - [UFO](https://github.com/microsoft/UFO) ![GitHub Repo stars](https://img.shields.io/github/stars/microsoft/UFO?style=social) - UFO (UI-Focused Agent) is a Microsoft Research project that enables LLM agents to interact with Windows desktop applications via GUI automation.
 - [UI-TARS Desktop](https://github.com/bytedance/UI-TARS-desktop) ![GitHub Repo stars](https://img.shields.io/github/stars/bytedance/UI-TARS-desktop?style=social) - Multimodal agent stack from ByteDance for GUI, browser, computer, and product workflows through CLI, web UI, vision, and MCP tools.
 - [Vibe Kanban](https://github.com/BloopAI/vibe-kanban) ![GitHub Repo stars](https://img.shields.io/github/stars/BloopAI/vibe-kanban?style=social) - Kanban workspace for planning, reviewing, and running coding agents such as Claude Code, Gemini CLI, Codex, and Amp.
+- [Browser use Permission Layer](https://github.com/49Agents/browser-use-permission-layer) - Open-source permission layer for browser-driving agents: free rules settle most steps, risky ones (pay, send, delete, upload, accept terms) wait for one-click approval.
 
 <a id="data-ingestion-mlops-substrate"></a>
 ## Data / ingestion / MLOps substrate
