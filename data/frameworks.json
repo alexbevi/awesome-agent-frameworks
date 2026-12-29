@@ -1056,6 +1056,13 @@
       "description": "Zerolang (the programming language for agents) is an experimental Vercel Labs project: a graph-native language where the semantic graph (zero.graph) is the program database."
     },
     {
+      "name": "Agent Swarm",
+      "category": "Agent platform / control plane",
+      "url": "https://github.com/desplega-ai/agent-swarm",
+      "repo": "desplega-ai/agent-swarm",
+      "description": "Open-source, self-hosted platform where a lead agent routes requests from chat, code hosts and email to specialized worker agents, with one shared memory and human approval steps."
+    },
+    {
       "name": "Agno AgentOS",
       "category": "Agent platform / control plane",
       "url": "https://www.agno.com/agentos",
