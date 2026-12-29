@@ -181,6 +181,7 @@ Execution engines for graph-based or durable agent workflows, including checkpoi
 
 Production platforms and control planes for deploying, running, managing, and governing agent systems across self-hosted, managed, or hybrid environments.
 
+- [Agent Swarm](https://github.com/desplega-ai/agent-swarm) ![GitHub Repo stars](https://img.shields.io/github/stars/desplega-ai/agent-swarm?style=social) - Open-source, self-hosted platform where a lead agent routes requests from chat, code hosts and email to specialized worker agents, with one shared memory and human approval steps.
 - [Agno AgentOS](https://www.agno.com/agentos) - Commercial control plane for deploying and operating Agno agents with sessions, memory, traces, monitoring, and human approval workflows.
 - [Helix](https://github.com/helixml/helix) ![GitHub Repo stars](https://img.shields.io/github/stars/helixml/helix?style=social) - Self-hosted agent platform that provisions private compute for agent fleets across SaaS and open model providers.
 - [Kitaru](https://github.com/zenml-io/kitaru) ![GitHub Repo stars](https://img.shields.io/github/stars/zenml-io/kitaru?style=social) - Self-hosted, framework-agnostic runtime for deploying and operating production AI agents.
