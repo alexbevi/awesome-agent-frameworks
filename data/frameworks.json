@@ -2672,6 +2672,13 @@
       "description": "Monocle is an open-source (Apache 2.0) library for tracing and testing GenAI apps and agents, governed as a Linux Foundation AI & Data project (LF sandbox)."
     },
     {
+      "name": "NeoMundi Agentic Metrology",
+      "category": "Observability / evals",
+      "url": "https://github.com/neomundi-io/n8n-nodes-neomundi",
+      "repo": "neomundi-io/n8n-nodes-neomundi",
+      "description": "TypeScript n8n connector that groups measured workflow steps in mission manifests and compares observations across runs."
+    },
+    {
       "name": "OpenLLMetry",
       "category": "Observability / evals",
       "url": "https://github.com/traceloop/openllmetry",
